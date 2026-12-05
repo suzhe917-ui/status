@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-05 16:11 (北京时间)",
+  "updated": "2026-12-05 17:27 (北京时间)",
   "items": [
     {
       "name": "CF 边缘节点",
       "icon": "☁️",
       "ok": true,
-      "detail": "HTTP 200 · 0.20 s"
+      "detail": "HTTP 200 · 0.14 s"
     },
     {
       "name": "东京服务器",
       "icon": "🗼",
       "ok": true,
-      "detail": "158 ms"
+      "detail": "110 ms"
     },
     {
       "name": "香港服务器",
       "icon": "🌃",
       "ok": true,
-      "detail": "198 ms"
+      "detail": "157 ms"
     },
     {
       "name": "旧金山节点",
       "icon": "🌉",
       "ok": true,
-      "detail": "HTTP 404 · 0.30 s"
+      "detail": "HTTP 404 · 0.22 s"
     },
     {
       "name": "新加坡节点",
       "icon": "🦁",
       "ok": true,
-      "detail": "HTTP 404 · 0.70 s"
+      "detail": "HTTP 404 · 0.66 s"
     },
     {
       "name": "免费沙盒",
