@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的服务器状态</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #0d1117; color: #e6edf3; padding: 22px 16px; max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 22px; text-align: center; }
+  #upd { text-align: center; color: #8b949e; font-size: 13px; margin: 6px 0 18px; }
+  .card { display: flex; align-items: center; gap: 12px; background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+  .icon { font-size: 26px; }
+  .name { font-size: 16px; font-weight: 700; flex: 1; }
+  .detail { color: #8b949e; font-size: 13px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+  .ok { background: #3fb950; box-shadow: 0 0 8px #3fb950; }
+  .bad { background: #f85149; box-shadow: 0 0 8px #f85149; }
+  .foot { text-align: center; color: #8b949e; font-size: 12px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<h1>📡 我的服务器状态</h1>
+<div id="upd">加载中…</div>
+<div id="list"></div>
+<div class="foot">每 30 分钟自动探活一次 · 只看活没活，不动任何配置</div>
+<script>
+fetch('status.json?t=' + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById('upd').textContent = '最后检查：' + d.updated;
+  document.getElementById('list').innerHTML = d.items.map(i =>
+    '<div class="card"><span class="icon">' + i.icon + '</span>' +
+    '<span class="name">' + i.name + '<br><span class="detail">' + i.detail + '</span></span>' +
+    '<span class="dot ' + (i.ok ? 'ok' : 'bad') + '"></span></div>').join('');
+}).catch(() => { document.getElementById('upd').textContent = '状态数据还没生成，稍后再来'; });
+</script>
+</body>
+</html>
