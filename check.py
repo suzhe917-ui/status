@@ -29,7 +29,8 @@ add("东京服务器", "🗼", tcp(os.environ["TOKYO_HOST"], 443))
 add("香港服务器", "🌃", tcp(os.environ["HK_HOST"], 443))
 add("旧金山节点", "🌉", http("https://" + os.environ["UNIKRAFT_SF"]))
 add("新加坡节点", "🦁", http("https://" + os.environ["UNIKRAFT_SG"]))
-add("免费沙盒", "📦", tcp(os.environ["ALTARE_HOST"], 25729))
+add("Altare 应用", "🚀", http("https://test-app-7gtz.go.altare.global"))
+add("胡萝卜大作战", "🥕", http("https://carrot-game.go.altare.global"))
 
 now = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
 out = {"updated": now + " (北京时间)", "items": items}
