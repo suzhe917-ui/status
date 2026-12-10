@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-11 07:16 (北京时间)",
+  "updated": "2026-12-11 07:20 (北京时间)",
   "items": [
     {
       "name": "CF 边缘节点",
       "icon": "☁️",
       "ok": true,
-      "detail": "HTTP 200 · 0.15 s"
+      "detail": "HTTP 200 · 0.21 s"
     },
     {
       "name": "东京服务器",
       "icon": "🗼",
       "ok": true,
-      "detail": "100 ms"
+      "detail": "128 ms"
     },
     {
       "name": "香港服务器",
       "icon": "🌃",
       "ok": true,
-      "detail": "142 ms"
+      "detail": "184 ms"
     },
     {
       "name": "旧金山节点",
       "icon": "🌉",
-      "ok": false,
-      "detail": "HTTP 404 · 0.18 s"
+      "ok": true,
+      "detail": "189 ms"
     },
     {
       "name": "新加坡节点",
       "icon": "🦁",
-      "ok": false,
-      "detail": "HTTP 404 · 0.60 s"
+      "ok": true,
+      "detail": "296 ms"
     },
     {
       "name": "天长美食站",
       "icon": "🍜",
       "ok": true,
-      "detail": "HTTP 200 · 0.13 s"
+      "detail": "HTTP 200 · 0.22 s"
     },
     {
       "name": "美食站后端",
       "icon": "🚀",
       "ok": true,
-      "detail": "HTTP 200 · 0.60 s"
+      "detail": "HTTP 200 · 0.68 s"
     },
     {
       "name": "胡萝卜大作战",
       "icon": "🥕",
       "ok": true,
-      "detail": "HTTP 200 · 0.30 s"
+      "detail": "HTTP 200 · 0.24 s"
     }
   ]
 }
