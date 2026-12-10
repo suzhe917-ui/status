@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-10 23:21 (北京时间)",
+  "updated": "2026-12-11 01:07 (北京时间)",
   "items": [
     {
       "name": "CF 边缘节点",
       "icon": "☁️",
       "ok": true,
-      "detail": "HTTP 200 · 0.25 s"
+      "detail": "HTTP 200 · 0.09 s"
     },
     {
       "name": "东京服务器",
       "icon": "🗼",
       "ok": true,
-      "detail": "137 ms"
+      "detail": "99 ms"
     },
     {
       "name": "香港服务器",
       "icon": "🌃",
       "ok": true,
-      "detail": "174 ms"
+      "detail": "139 ms"
     },
     {
       "name": "旧金山节点",
       "icon": "🌉",
       "ok": true,
-      "detail": "HTTP 404 · 0.26 s"
+      "detail": "HTTP 404 · 0.18 s"
     },
     {
       "name": "新加坡节点",
       "icon": "🦁",
       "ok": true,
-      "detail": "HTTP 404 · 0.70 s"
+      "detail": "HTTP 404 · 0.57 s"
     },
     {
       "name": "Altare 应用",
       "icon": "🚀",
       "ok": true,
-      "detail": "HTTP 404 · 0.26 s"
+      "detail": "HTTP 404 · 0.18 s"
     },
     {
       "name": "胡萝卜大作战",
       "icon": "🥕",
       "ok": true,
-      "detail": "HTTP 200 · 0.44 s"
+      "detail": "HTTP 200 · 0.38 s"
     }
   ]
 }
