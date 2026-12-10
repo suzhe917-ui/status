@@ -16,7 +16,9 @@ def http(url):
         with urllib.request.urlopen(req, timeout=10) as r:
             return True, f"HTTP {r.status} · {(time.time()-t):.2f} s"
     except urllib.error.HTTPError as e:
-        return True, f"HTTP {e.code} · {(time.time()-t):.2f} s"
+        # 404/410 means the app is gone (e.g. deleted test-app) — report down.
+        # Other codes (403 etc.) still prove the host is alive.
+        return e.code not in (404, 410), f"HTTP {e.code} · {(time.time()-t):.2f} s"
     except Exception:
         return False, "无响应"
 
@@ -29,7 +31,8 @@ add("东京服务器", "🗼", tcp(os.environ["TOKYO_HOST"], 443))
 add("香港服务器", "🌃", tcp(os.environ["HK_HOST"], 443))
 add("旧金山节点", "🌉", http("https://" + os.environ["UNIKRAFT_SF"]))
 add("新加坡节点", "🦁", http("https://" + os.environ["UNIKRAFT_SG"]))
-add("Altare 应用", "🚀", http("https://test-app-7gtz.go.altare.global"))
+add("天长美食站", "🍜", http("https://suzhelab.com"))
+add("美食站后端", "🚀", http("https://tianchang-food-backend.go.altare.global"))
 add("胡萝卜大作战", "🥕", http("https://carrot-game.go.altare.global"))
 
 now = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
